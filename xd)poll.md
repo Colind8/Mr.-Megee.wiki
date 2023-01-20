@@ -7,6 +7,8 @@ Each poll has an ID that you can use to find the exact poll again in case you ne
 ## `xd)poll`
 Get a random poll. Excludes polls you've already voted for.
 
+***
+
 ## `xd)poll create <question>? <option a>? <option b>?`
 Create a poll. Each question and options MUST end with a `?`.
 ### Arguments
@@ -16,6 +18,8 @@ Create a poll. Each question and options MUST end with a `?`.
 ### Example
 `xd)poll create What's your favorite color? Red? Blue?`
 
+***
+
 ## `xd)poll vote <id> <option>`
 Vote on a poll
 ### Arguments
@@ -24,10 +28,14 @@ Vote on a poll
 ### Example
 `xd)poll vote 5213752624 a`
 
+***
+
 ## `xd)poll search <id>`
 Returns the poll and its current results by ID.
 ### Arguments
 `<id>` is the ID of the poll. You'll need to already know it before using this command.
+
+***
 
 ## `xd)poll list [sort] [filter] [page]`
 Returns a list of polls.
@@ -48,6 +56,8 @@ Returns a list of polls.
 `xd)poll list n v` - _Shows a list of polls you've voted on sorted by newest_
 `xd)poll list mv -b` - _Shows a list of polls you haven't voted on or created sorted by most voted_
 `xd)poll list o -c` - _Shows a list of polls you didn't create sorted by oldest_
+
+***
 
 ## `xd)poll rand`
 Get a true random poll. It may include a poll you've already voted for.
