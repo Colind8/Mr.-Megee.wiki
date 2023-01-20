@@ -13,8 +13,11 @@ Get a random poll. Excludes polls you've already voted for.
 Create a poll. Each question and options MUST end with a `?`.
 ### Arguments
 `<question>` is the question you're asking
+
 `<option 1>` is the first answer people can choose
+
 `<option 2>` is the second answer people can choose.
+
 ### Example
 `xd)poll create What's your favorite color? Red? Blue?`
 
@@ -24,7 +27,9 @@ Create a poll. Each question and options MUST end with a `?`.
 Vote on a poll
 ### Arguments
 `<id>` is the ID of the poll. It should be on the embed for it.
+
 `<option>` is which option of the poll you are voting. Should be either "`a`" or "`b`"
+
 ### Example
 `xd)poll vote 5213752624 a`
 
@@ -45,16 +50,20 @@ Returns a list of polls.
 * `o` to sort by oldest
 * `mv` to sort by most voted
 * `lv` to sort by least voted
+
 `[filter]` filters the list to what you want. Can be one of the following: 
 * `v` to filter by posts you've voted on
 * `c` to filter by posts you've created
 * `b` to filter by posts you've voted on and created
 * `n` to have no filter
 * Adding a `-` in front of the filter will exclude the filtered results rather than only showing the filtered results.
+
 `[page]` is what page of the list you want to show.
 ### Examples
 `xd)poll list n v` - _Shows a list of polls you've voted on sorted by newest_
+
 `xd)poll list mv -b` - _Shows a list of polls you haven't voted on or created sorted by most voted_
+
 `xd)poll list o -c` - _Shows a list of polls you didn't create sorted by oldest_
 
 ***
