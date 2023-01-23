@@ -4,12 +4,16 @@ xd)poll allows you and others to create and vote on user made polls. Every poll 
 Each poll has an ID that you can use to find the exact poll again in case you need it.
 
 # Commands
-## `xd)poll`
+## xd)poll
+`xd)poll`
+
 Get a random poll. Excludes polls you've already voted for.
 
 ***
 
-## `xd)poll create <question>? <option a>? <option b>?`
+## xd)poll create
+`xd)poll create <question>? <option a>? <option b>?`
+
 Create a poll. Each question and options MUST end with a `?`.
 ### Arguments
 `<question>` is the question you're asking
@@ -23,7 +27,9 @@ Create a poll. Each question and options MUST end with a `?`.
 
 ***
 
-## `xd)poll vote <id> <option>`
+## xd)poll vote
+`xd)poll vote <id> <option>`
+
 Vote on a poll
 ### Arguments
 `<id>` is the ID of the poll. It should be on the embed for it.
@@ -35,14 +41,18 @@ Vote on a poll
 
 ***
 
-## `xd)poll search <id>`
+## xd)poll search
+`xd)poll search <id>`
+
 Returns the poll and its current results by ID.
 ### Arguments
 `<id>` is the ID of the poll. You'll need to already know it before using this command.
 
 ***
 
-## `xd)poll list [sort] [filter] [page]`
+## xd)poll list
+`xd)poll list [sort] [filter] [page]`
+
 Returns a list of polls.
 ### Arguments
 `[sort]` is how you want the list sorted. It can be one of the following:
@@ -68,5 +78,7 @@ Returns a list of polls.
 
 ***
 
-## `xd)poll rand`
+## xd)poll rand
+`xd)poll rand`
+
 Get a true random poll. It may include a poll you've already voted for.
