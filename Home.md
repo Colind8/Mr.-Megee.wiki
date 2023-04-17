@@ -20,11 +20,11 @@ Welcome to the Mr. Megee wiki!
 - `xd)quote [create quote]` -- Create or recieve a quote.
 - `xd)supersecretcommand` -- Shh...
 ## GAMES
-- `xd)idle` -- The Mr. Megee Idle Game!
+- [`xd)idle`](https://github.com/Colind8/Mr.-Megee/wiki/xd\)idle) -- The Mr. Megee Idle Game!
 - `xd)rps <rock/paper/scissors>` -- Battle Mr. Megee in ROCK PAPER SCISSORS!!!
 - `xd)steamroll [steamID]` -- Returns a random game for you to play.
 ## OTHERS
 - `xd)hug <@someone>` -- Give somebody a hug!
-- `xd)poll help` -- Create and Vote on public polls
+- [`xd)poll help`](https://github.com/Colind8/Mr.-Megee/wiki/xd\)poll) -- Create and Vote on public polls
 - `xd)r/ <subreddit>` -- Get a random post on a subreddit
 - `xd)snowball <@someone>` -- Chuck a snowball at your friend
